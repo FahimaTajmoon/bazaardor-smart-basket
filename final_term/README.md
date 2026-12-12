@@ -5,6 +5,7 @@
 | `lab07_pandas.ipynb` | Lab 07: Pandas inspection, filtering, sorting, aggregation and the final challenge |
 | `lab08_matplotlib.ipynb` | Lab 08: line, scatter, bar, histogram, pie and subplot charts |
 | `lab09_preprocessing.ipynb` | Lab 09: preprocessing for Checkpoint 2, from the original WFP file to model-ready data |
+| `model_linear_regression.ipynb` | Checkpoint 2, Minhazul: Linear Regression on `bazaardor_preprocessed.csv` (test MAE about Tk 9, R² 0.92) |
 | `data/bazaardor_clean_prices.csv` | Cleaned dataset used by the Lab 07 and Lab 08 notebooks (20,820 rows, 12 columns) |
 | `data/bazaardor_preprocessed.csv` | **Use this for the Checkpoint 2 models.** Made by Lab 09: 20,839 rows, item and division one-hot encoded, new features, target `price` (and `log_price`), not scaled |
 | `data/train_scaled.csv`, `data/test_scaled.csv` | The same data split 80:20 (random_state=42), numerical features standardized with the scaler fitted on the training set only |
