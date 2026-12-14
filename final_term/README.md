@@ -10,6 +10,7 @@
 | `data/train_scaled.csv`, `data/test_scaled.csv` | The same data split 80:20 (random_state=42), numerical features standardized with the scaler fitted on the training set only |
 | `data/wfp_food_prices_bgd.csv` | Original WFP file, not edited |
 | `data/DATASET.md` | Source, licence, columns and cleaning steps |
+| `model_knn.ipynb` | Checkpoint 2, Minhazul: K-Nearest Neighbours from the original WFP file (Lab 9 preprocessing, scaling and K experiments; test MAE about Tk 5, R² 0.96) |
 
 Dataset: *Bangladesh - Food Prices*, World Food Programme, from the Humanitarian Data Exchange
 (https://data.humdata.org/dataset/wfp-food-prices-for-bangladesh), licence CC BY-IGO.
