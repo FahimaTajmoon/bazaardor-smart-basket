@@ -11,8 +11,9 @@
 | `data/wfp_food_prices_bgd.csv` | Original WFP file, not edited |
 | `data/DATASET.md` | Source, licence, columns and cleaning steps |
 | `model_knn.ipynb` | Checkpoint 2, Minhazul: K-Nearest Neighbours from the original WFP file (Lab 9 preprocessing, scaling and K experiments; test MAE about Tk 5, R² 0.96) |
+| `model_linear_regression.ipynb` | Checkpoint 2, Arif: Linear Regression with six preprocessing experiments (test MAE about Tk 6.4, R² 0.96) |
 | `model_gradient_boosting.ipynb` | Checkpoint 2, Fahima: Gradient Boosting with lag features, tested on 2026 (MAE about Tk 10, R² 0.84) |
-| `figures/` | Output figures of both models, used in the report |
+| `figures/` | Output figures of all three models, used in the report |
 | `report/` | Final-term project report (PDF, 5 pages) |
 | `requirements.txt` | Python packages: `pip install -r requirements.txt` |
 
