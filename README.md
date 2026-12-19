@@ -52,3 +52,9 @@ Records are saved to `data/prices.json` after every change and loaded at start.
 price, unit, category and date: all 8 items at all 5 Dhaka bazaars on
 15 October 2026, plus 5 items at 2 bazaars a week earlier. The prices are realistic
 examples for demonstration, not official prices.
+
+## Final-term project
+
+The data science extension is in [`final_term/`](final_term/): Labs 7-9, the KNN and Gradient Boosting
+models, the WFP dataset (raw and processed), output figures and the report
+([`final_term/report/`](final_term/report/)).

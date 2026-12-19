@@ -11,6 +11,10 @@
 | `data/wfp_food_prices_bgd.csv` | Original WFP file, not edited |
 | `data/DATASET.md` | Source, licence, columns and cleaning steps |
 | `model_knn.ipynb` | Checkpoint 2, Minhazul: K-Nearest Neighbours from the original WFP file (Lab 9 preprocessing, scaling and K experiments; test MAE about Tk 5, R² 0.96) |
+| `model_gradient_boosting.ipynb` | Checkpoint 2, Fahima: Gradient Boosting with lag features, tested on 2026 (MAE about Tk 10, R² 0.84) |
+| `figures/` | Output figures of both models, used in the report |
+| `report/` | Final-term project report (PDF, 5 pages) |
+| `requirements.txt` | Python packages: `pip install -r requirements.txt` |
 
 Dataset: *Bangladesh - Food Prices*, World Food Programme, from the Humanitarian Data Exchange
 (https://data.humdata.org/dataset/wfp-food-prices-for-bangladesh), licence CC BY-IGO.
